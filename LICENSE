@@ -1,0 +1,22 @@
+Fair Source License (FSL 1.1)
+================================
+
+Licensor: sirToby99 (original SwipeNode), Nefas11 (OpenClaw integration)
+
+Licensed Work: SwipeNode
+Effective Date: 2026-03-12
+
+Additional Use Grant: You may make up to 50 additional copies of the Licensed Work available, internal or external.
+
+Get Subsidized Licenses: visit https://fair.io
+
+The Licensor covenants that the Licensor will not take any legal action against You for any code review activity (such as sending pull requests or audits) initiated by You against the Licensed Work that is conducted for the purpose of improving the Licensed Work, unless:
+1. the code review activity is not happening as part of providing the Licensed Work to third parties on a Paid Basis, and
+2. the Licensor has not distributed to You patches made available for Licensees (generally distributed as Security Patches).
+
+---
+
+For full FSL 1.1 terms: https://fair.io/
+
+Original SwipeNode: https://github.com/sirToby99/swipenode
+OpenClaw Skill: https://github.com/Nefas11/swipenode
